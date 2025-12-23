@@ -29,13 +29,16 @@ vim.opt.rtp:prepend(lazypath)
 
 -- Pure Lua Plugins (Low Dependency)
 require("lazy").setup({
-  "ellisonleao/gruvbox.nvim",     -- Amazing Theme
+--  "ellisonleao/gruvbox.nvim",     -- Amazing Theme
+  "NTBBloodbath/doom-one.nvim",     -- Amazing Theme
   "nvim-lualine/lualine.nvim",    -- Fast Status Line
   "akinsho/bufferline.nvim",     -- Tabs at the top
   "nvim-lua/plenary.nvim",       -- Required by many things
 })
 
 -- Load Theme
-vim.cmd([[colorscheme gruvbox]])
+-- vim.cmd([[colorscheme gruvbox]])
+-- vim.cmd([[colorscheme gruvbox]])
+vim.cmd([[colorscheme doom-one]])
 require('lualine').setup()
 require('bufferline').setup()
