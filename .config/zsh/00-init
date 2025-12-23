@@ -1,0 +1,44 @@
+# -----------------------------------------------------
+# INIT
+# -----------------------------------------------------
+# -----------------------------------------------------
+# XDG Base Directory Specification
+# -----------------------------------------------------
+# Define the BASE XDG variables explicitly
+export XDG_CONFIG_HOME="$HOME/.config"
+export XDG_DATA_HOME="$HOME/.local/share"
+export XDG_CACHE_HOME="$HOME/.cache"
+export XDG_STATE_HOME="$HOME/.local/state"
+
+# Language / Dev Redirections
+export GOPATH="$XDG_DATA_HOME/go"
+export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
+export PYTHONSTARTUP="$XDG_CONFIG_HOME/python/pythonrc"
+export ANDROID_SDK_HOME="$XDG_CONFIG_HOME/android"
+
+# Tool Redirections
+export WGETRC="$XDG_CONFIG_HOME/wget/wgetrc"
+export INPUTRC="$XDG_CONFIG_HOME/shell/inputrc"
+export GNUPGHOME="$XDG_DATA_HOME/gnupg"
+export PASSWORD_STORE_DIR="$XDG_DATA_HOME/password-store"
+
+# System / Shell State
+export SQLITE_HISTORY="$XDG_DATA_HOME/sqlite_history"
+export HISTFILE="$XDG_STATE_HOME/zsh/history" # Fixed from your env output
+
+# -----------------------------------------------------
+# Tool Redirections
+# -----------------------------------------------------
+export ZSH="$XDG_DATA_HOME/oh-my-zsh"
+export CARGO_HOME="$XDG_DATA_HOME/cargo"
+export ANSIBLE_HOME="$XDG_DATA_HOME/ansible"
+export HISTFILE="$XDG_STATE_HOME/zsh/history"
+
+# -----------------------------------------------------
+# Path & Editor
+# -----------------------------------------------------
+export EDITOR=nvim
+export PATH="$PATH:$CARGO_HOME/bin:$HOME/.local/bin"
+
+# Ensure history directory exists so zsh can write to it
+[ ! -d "$XDG_STATE_HOME/zsh" ] && mkdir -p "$XDG_STATE_HOME/zsh"

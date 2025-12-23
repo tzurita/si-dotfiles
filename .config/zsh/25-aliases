@@ -1,0 +1,23 @@
+# ~/.config/zshrc/25-aliases
+
+# General
+alias c='clear'
+alias nf='fastfetch'
+alias pf='fastfetch'
+alias ff='fastfetch'
+alias ls='eza -a --icons=always'
+alias ll='eza -al --icons=always'
+alias lt='eza -a --tree --level=1 --icons=always'
+alias v='$EDITOR'
+alias vim='$EDITOR'
+alias wifi='nmtui'
+
+# RHEL Package Management (DNF)
+alias dnfin='sudo dnf install'
+alias dnfupg='sudo dnf upgrade'
+alias dnfsearch='dnf search'
+alias dnfhist='dnf history'
+
+# System
+alias shutdown='systemctl poweroff'
+alias update-grub='sudo grub2-mkconfig -o /boot/grub2/grub.cfg' # RHEL specific path
