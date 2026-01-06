@@ -13,8 +13,8 @@ export PATH="$XDG_DATA_HOME/.npm-global/bin:$PATH:$XDG_DATA_HOME/.config/emacs/b
 # -----------------------------------------------------
 # Tom's Aliases
 # -----------------------------------------------------
-alias apl='ansible-playbook.
-alias cdg='cd $HOME/repos.
+alias apl='ansible-playbook'
+alias cdg='cd $HOME/repos'
 alias ls='eza --icons=always --group'
 alias ll='eza -al --icons=always --group'
 alias lt='eza -a --tree --level=1 --icons=always --group'
